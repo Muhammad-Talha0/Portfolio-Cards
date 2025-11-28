@@ -1,0 +1,146 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Poppins, sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #000814, #001d3d);
+    color: white;
+    text-align: center;
+    padding: 40px 0;
+}
+
+
+.main-title {
+    font-size: 45px;
+    letter-spacing: 5px;
+    margin-bottom: 40px;
+    color: #00b4d8;
+}
+
+.container {
+    width: 90%;
+    margin: auto;
+    display: flex;
+    gap: 35px;
+    align-content: center;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+
+.card {
+    height: 430px;
+    width: 395px;
+    border: 1px solid #003566;
+    border-radius: 12px;
+    padding: 20px;
+    transition: 0.5s ease;
+    overflow: hidden;
+    min-height: 430px;     
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.card:hover {
+    transform: scale(1.06);
+    border-color: #00b4d8;
+    background-color: #000000ee;
+}
+
+.card-img {
+    width: 100%;
+    border-radius: 10px;
+    height: 230px;
+    object-fit: cover;
+}
+
+
+.text-box {
+    margin-top: 15px;
+}
+
+.title {
+    font-size: 24px;
+    transition: 0.3s;
+}
+
+.description {
+    margin-top: 10px;
+    font-size: 15px;
+    opacity: 0;
+    height: 0;
+    transition: 0.4s ease;
+}
+
+.card:hover .title {
+    opacity: 0;
+    height: 0;
+}
+
+.card:hover .description {
+    opacity: 1;
+    height: auto;
+}
+
+.btn-box {
+    margin-top: 20px;
+}
+
+.btn-box button {
+    background: #003566;
+    color: white;
+    border: none;
+    padding: 10px 18px;
+    margin: 5px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-box button:hover {
+    background: #00b4d8;
+}
+
+
+@media (max-width: 900px) {
+    .main-title {
+        font-size: 38px;
+    }
+
+    .card {
+        min-height: 420px;
+    }
+
+    .card-img {
+        height: 220px;
+    }
+}
+
+
+@media (max-width: 600px) {
+    body {
+        padding: 25px 0;
+    }
+
+    .main-title {
+        font-size: 32px;
+        letter-spacing: 3px;
+    }
+
+    .card {
+        padding: 15px;
+        min-height: 380px;
+    }
+
+    .card-img {
+        height: 200px;
+    }
+
+    .btn-box button {
+        width: 100%;
+    }
+}

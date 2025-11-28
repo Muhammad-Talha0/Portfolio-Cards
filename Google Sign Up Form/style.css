@@ -1,0 +1,359 @@
+
+body{
+    padding: 0;
+    margin: 0;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+
+}
+.main{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    width: 100vw;
+    background-color: rgb(240, 244, 250);
+    flex-direction: column;
+    
+}
+
+
+
+.white{
+    width: 72%;
+    height: 65%;
+    background-color: rgb(255, 255, 255);
+    border-radius: 30px;
+   display: flex;
+   flex-direction: row;
+}
+.right{
+    
+    height: 100%;
+    width: 50%;
+    
+}
+
+
+
+.img{
+    padding-top: 30px;
+    padding-left: 20px;
+}
+
+.text{
+    display: flex;
+    flex-direction: column;
+    padding-left: 6%;
+
+}
+
+.text1{
+    padding-top: 0.5%; 
+    font-size: 2.1em;
+    font-weight: 400;
+    
+}
+
+.text2{
+    padding-top: 2.5%;
+    font-size: large;
+}
+.left{
+    height: 100%;
+    width: 50%;
+    padding-right: 2%;
+    
+    display: flex;
+    flex-direction: column;
+}
+
+.left > input{
+   font-size: medium;
+   height: 15%;
+   border-radius: 5px;
+   border: 1px solid black;
+   margin-right: 20px;
+   padding-left: 5px;
+
+}
+
+.i1{
+    margin-top: 110px;
+
+}
+
+.i2{
+    margin-top: 30px;
+}
+
+button{
+    margin-right: 20px;
+    margin-top: 10%;
+    align-self:flex-end;
+    height: 10%;
+    width: 15%;
+    border-radius: 20px;
+    color: white;
+    background: rgb(10, 87, 209);
+    border-width: 0px;
+}
+
+
+.links{
+    width: 76%;
+    height: 5%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+.Lan{
+    margin-top: 1%;
+    margin-left: 2%;
+    align-self: flex-start;
+    background-color:rgb(240, 244, 250) ;
+    
+    
+}
+
+.Lan > option {
+    border: 0%;
+    background-color:rgb(240, 244, 250) ;
+}
+
+.hel{
+    margin-top: 1%;
+    margin-right: 2%;
+    display: flex;
+    width: 200px;
+    justify-content: space-between;
+    
+}
+/* S Laptop */
+@media screen and (max-width:1024px) and (min-width:769px) {
+    .white {
+        width: 78%;
+        height: 75%;
+    }
+}
+
+/* Tablet */
+@media screen and (max-width:768px) and (min-width:427px) {
+    .main{
+        background-color: rgb(255, 255, 255);
+    }
+    .white {
+        width: 100%;
+        height: 100%;
+        border-radius: 0%;
+    }
+.img{
+    padding-top: 20px;
+    padding-left: 20px;
+}
+ .text{
+    padding-left: 8%;
+
+}
+
+.text1{
+    padding-top: 0.5%; 
+    font-size: 2em;
+    font-weight: 400;
+    
+}
+
+.text2{
+    padding-top: 2.5%;
+    font-size: medium;
+}
+
+.left > input{
+   
+   height: 10%;
+   width: 80%;
+   margin-right: 20px;
+   padding-left: 5px;
+   border: 1px solid black;
+
+}
+
+.i1{
+    margin-top: 100px;
+
+}
+
+.i2{
+    margin-top: 25px;
+}
+
+button{
+    margin-right: 70px;
+    margin-top: 13%;
+    height: 8%;
+    width: 20%;
+    border-width: 0px;
+}
+
+
+
+.Lan{
+    margin-top: -8%;
+    margin-left: -12%;
+    align-self: flex-start;
+    background-color:rgb(240, 244, 250) ;
+    
+    
+}
+
+
+
+.hel{
+    font-size: 12px;
+    margin-top: -8%;
+    margin-right: -10%;
+    justify-content: space-evenly;
+
+}
+
+}
+
+/* L Mobile */
+@media screen and (max-width:426px) {
+
+ .main{
+    background-color: rgb(255, 255, 255);
+    
+}
+
+
+
+.white{
+    width: 100%;
+    height: 100%;
+    background-color: rgb(255, 255, 255);
+    border-radius: 0%;
+    flex-direction: column;
+}
+.right{
+    
+    height: 50%;
+    width: 100%;
+    
+}
+
+
+
+.img{
+    padding-top: 15px;
+    padding-left: 15px;
+}
+
+.text{
+    padding-left: 5%;
+
+}
+
+.text1{
+    padding-top: 0.5%; 
+    font-size: 2.1em;
+    font-weight: 400;
+    
+}
+
+.text2{
+    padding-top: 3%;
+    font-size: large;
+}
+.left{
+    margin-top:-32%;
+    height: 70%;
+    width: 100%;
+    padding-right: 2%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.left > input{
+   font-size: medium;
+   height: 15%;
+   border-radius: 5px;
+   border: 1px solid black;
+   margin-left: 20px;
+   padding-left: 5px;
+
+}
+
+.i1{
+    margin-top: 110px;
+
+}
+
+.i2{
+    margin-top: 30px;
+}
+
+button{
+    margin-right: 20px;
+    margin-top: 10%;
+    height: 12%;
+    width: 20%;
+    border-width: 0px;
+
+}
+
+
+.links{
+    width: 76%;
+    height: 5%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+.Lan{
+    margin-top: 15%;
+    margin-left: -12%;
+    
+    
+    
+    
+}
+
+.Lan > option {
+    border: 0%;
+    background-color:rgb(240, 244, 250) ;
+}
+
+.hel{
+    margin-top: 15%;
+    margin-right: -12%;
+    font-size: small;
+    width: 150px;
+    
+    
+}
+}
+
+@media screen and (max-width:376px) {
+    .hel{
+    position: absolute;
+    padding-bottom: 10%;
+    margin-top: 26%;
+    margin-bottom: 10%;
+    right: 69%;
+    font-size: small;
+    width: 150px;
+    
+    
+}
+
+}
+
+@media screen and (max-width:320px){
+    .hel{
+        right: 61%
+    }
+
+}
